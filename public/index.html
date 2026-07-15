@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajremin Jusufi — IFBB Pro & Personal Trainer</title>
+<meta name="description" content="Faqja zyrtare e Ajremin Jusufi, atlet IFBB Muscular Physique dhe personal trainer. Rezervo termin, shiko rezultatet dhe kontakto direkt.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#" class="brand">AJREMIN <span>JUSUFI</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" data-i18n="nav.about">Rreth Meje</a></li>
+      <li><a href="#achievements" data-i18n="nav.achievements">Arritjet</a></li>
+      <li><a href="#gallery" data-i18n="nav.gallery">Galeria</a></li>
+      <li><a href="#videos" data-i18n="nav.videos">Video</a></li>
+      <li><a href="#plan" data-i18n="nav.plan">Plani & Trupi</a></li>
+      <li><a href="#transform" data-i18n="nav.transform">Transformimi</a></li>
+      <li><a href="#booking" data-i18n="nav.booking">Rezervo Termin</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button class="lang-flag" data-lang="sq" title="Shqip">🇦🇱 SQ</button>
+        <button class="lang-flag" data-lang="en" title="English">🇬🇧 EN</button>
+        <button class="lang-flag" data-lang="mk" title="Македонски">🇲🇰 MK</button>
+      </div>
+      <button class="burger" id="burgerBtn">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO (video kryesor - kamer e drejtperdrejte) ================= -->
+<header class="hero">
+  <video autoplay muted loop playsinline poster="assets/images/portrait1.jpg">
+    <source src="assets/videos/ajremin4.mp4" type="video/mp4">
+  </video>
+  <div class="hero-content">
+    <span class="hero-tag" data-i18n="hero.tag">IFBB PRO • KAMPION KOMBËTAR • KAMPION BALLKANIK</span>
+    <h1 data-i18n="hero.title">AJREMIN JUSUFI</h1>
+    <p class="hero-subtitle" data-i18n="hero.subtitle">Personal Trainer & Atlet IFBB Muscular Physique</p>
+    <div class="hero-ctas">
+      <a href="#booking" class="btn btn-primary" data-i18n="hero.cta.book">Rezervo Terminin Tënd</a>
+      <a href="#motivational" class="btn btn-outline" data-i18n="hero.cta.watch">Motivo Veten</a>
+    </div>
+  </div>
+  <div class="scroll-cue"></div>
+</header>
+
+<!-- ================= MARQUEE (banner qe leviz nga majtas ne djathtas) ================= -->
+<div class="marquee">
+  <div class="marquee-track">
+    <div class="marquee-group"><span data-i18n="marquee.text">IFBB PRO ✦ 10x KAMPION KOMBËTAR ✦ 3 IFBB PRO CARD ✦ TOP 5 NË EVROPË ✦ KAMPION BALLKANIK & MEDITERRAN ✦ PERSONAL TRAINER ✦ </span></div>
+    <div class="marquee-group" aria-hidden="true"><span data-i18n="marquee.text">IFBB PRO ✦ 10x KAMPION KOMBËTAR ✦ 3 IFBB PRO CARD ✦ TOP 5 NË EVROPË ✦ KAMPION BALLKANIK & MEDITERRAN ✦ PERSONAL TRAINER ✦ </span></div>
+  </div>
+</div>
+
+<!-- ================= MOTIVATIONAL VIDEO BLOCK ================= -->
+<section class="motivational" id="motivational">
+  <div class="motivational-flash" id="motivationalFlash"></div>
+  <div class="motivational-text" id="motivationalText">Disiplina fillon kur motivimi mbaron.</div>
+  <div class="motivational-tag" data-i18n="motivational.hint">↻ Kliko për motivim</div>
+</section>
+
+<!-- ================= ABOUT / BIO ================= -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="about.eyebrow">BIOGRAFIA</span>
+      <h2 class="about-title" data-i18n="about.title">S'jam thjesht kampion — jam ndërtuar 10 herë mbi skenë.</h2>
+      <p data-i18n="about.body">Jam Ajremin Jusufi, atlet IFBB Muscular Physique nga Maqedonia e Veriut. Kam fituar tituj kombëtarë e ballkanikë, jam nderuar me 3 IFBB Pro Card dhe jam renditur ndër top 5 në Evropë. Sot e ndaj gjithë përvojën time si personal trainer — për ata që duan të ndërtojnë jo vetëm trup, por disiplinë.</p>
+      <div class="stat-grid">
+        <div class="stat-card"><div class="stat-num" data-i18n="about.stat1.num">10x</div><div class="stat-label" data-i18n="about.stat1.label">Kampion Titullar</div></div>
+        <div class="stat-card"><div class="stat-num" data-i18n="about.stat2.num">3</div><div class="stat-label" data-i18n="about.stat2.label">IFBB Pro Card</div></div>
+        <div class="stat-card"><div class="stat-num" data-i18n="about.stat3.num">Top 5</div><div class="stat-label" data-i18n="about.stat3.label">Në Evropë</div></div>
+        <div class="stat-card"><div class="stat-num" data-i18n="about.stat4.num">🏆</div><div class="stat-label" data-i18n="about.stat4.label">Kampion Ballkanik & Mediterran</div></div>
+      </div>
+    </div>
+    <div class="about-portrait reveal">
+      <img src="assets/images/gym3.jpg" alt="Ajremin Jusufi">
+      <div class="float-badge anim-float" style="top:20px; right:20px;">IFBB PRO CARD</div>
+      <div class="float-badge anim-drift" style="bottom:20px; left:20px; background:var(--red); color:#fff;">10x KAMPION</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+<section id="achievements" class="section-alt">
+  <div class="container">
+    <div class="ach-head reveal">
+      <span class="eyebrow" data-i18n="achievements.eyebrow">REZULTATET</span>
+      <h2 data-i18n="achievements.title">Rezultatet Zyrtare të Garave</h2>
+    </div>
+
+    <div class="table-wrap reveal">
+      <table class="result-table">
+        <caption data-i18n="achievements.table1.title">Kampionati Kombëtar — Muscular Men's Physique</caption>
+        <thead>
+          <tr><th>#</th><th>Emri</th><th>Shteti</th><th>Lindur</th><th>Score</th></tr>
+        </thead>
+        <tbody>
+          <tr class="place-1"><td><span class="place-pill">1</span></td><td>Ajremin Jusufi</td><td>North Macedonia</td><td>1993</td><td>8</td></tr>
+          <tr><td><span class="place-pill">2</span></td><td>Francesco Pannone</td><td>Italy</td><td>1981</td><td>8</td></tr>
+          <tr><td><span class="place-pill">3</span></td><td>Maxime Lemaire</td><td>France</td><td>1988</td><td>13</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap reveal">
+      <table class="result-table">
+        <caption data-i18n="achievements.table2.title">Muscular Men's Physique Open</caption>
+        <thead>
+          <tr><th>#</th><th>Emri</th><th>Shteti</th><th>Lindur</th><th>Score</th></tr>
+        </thead>
+        <tbody>
+          <tr class="place-1"><td><span class="place-pill">1</span></td><td>Jusufi Ajremin</td><td>North Macedonia</td><td>1993</td><td>5</td></tr>
+          <tr><td><span class="place-pill">2</span></td><td>Qiriqi Arsim</td><td>Kosovo</td><td>1992</td><td>10</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="links-row reveal">
+      <a class="pill-link" href="https://kulturistika.ronnie.cz/img/data/mix/dokumenty/Semi-Pro-Grand-Prix-Herkules-2026-vysledky.pdf" target="_blank" rel="noopener" data-i18n="achievements.pdf">Shiko rezultatet e plota (Herkules Grand Prix) — PDF</a>
+      <a class="pill-link" href="https://alopress.mk/2026/04/18/ajremin-jusufi-shpallet-per-here-te-trete-kampion-nacional-ne-maqedoni-ne-kategorine-muscular-physique/" target="_blank" rel="noopener" data-i18n="achievements.press">Lexo në Portal: Alopress.mk</a>
+      <a class="pill-link" href="https://ifbb.com/" target="_blank" rel="noopener" data-i18n="achievements.ifbb">Profili në IFBB.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY (fotot - siç ishin) ================= -->
+<section id="gallery">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:26px;">
+      <span class="eyebrow" data-i18n="gallery.eyebrow">MOMENTE</span>
+      <h2 data-i18n="gallery.title">Nga Skena e Garave</h2>
+    </div>
+    <div class="gallery-viewport reveal">
+      <div class="gallery-track">
+        <div class="gallery-group">
+          <div class="gallery-card anim-float"><img src="assets/images/comp1.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/comp4.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/podium3.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/comp5.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/comp7.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/comp8.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/comp2.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/trophy1.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/trophy-table.jpg" alt=""></div>
+        </div>
+        <div class="gallery-group" aria-hidden="true">
+          <div class="gallery-card anim-float"><img src="assets/images/comp1.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/comp4.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/podium3.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/comp5.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/comp7.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/comp8.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/comp2.jpg" alt=""></div>
+          <div class="gallery-card anim-drift"><img src="assets/images/trophy1.jpg" alt=""></div>
+          <div class="gallery-card anim-float"><img src="assets/images/trophy-table.jpg" alt=""></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:56px;" data-i18n="gym.title">Në Palestër</h3>
+    <div class="glow-row reveal">
+      <div class="glow-card"><img src="assets/images/gym1.jpg" alt=""></div>
+      <div class="glow-card"><img src="assets/images/gym2.jpg" alt=""></div>
+      <div class="glow-card"><img src="assets/images/gym3.jpg" alt=""></div>
+      <div class="glow-card"><img src="assets/images/gym4.jpg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIDEOS (te gjera, njera poshte tjetres) ================= -->
+<section id="videos" class="section-alt">
+  <div class="container">
+    <div class="video-stack reveal">
+      <div class="video-wide"><video autoplay muted loop playsinline controls preload="auto"><source src="assets/videos/ajremin1.mp4" type="video/mp4"></video></div>
+      <div class="video-wide"><video autoplay muted loop playsinline controls preload="auto"><source src="assets/videos/ajremin3.mp4" type="video/mp4"></video></div>
+      <div class="video-wide"><video autoplay muted loop playsinline controls preload="auto"><source src="assets/videos/ajremin5.mp4" type="video/mp4"></video></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PLAN & TRUPI ================= -->
+<section id="plan">
+  <div class="container plan-grid">
+    <div class="plan-image-wrap reveal">
+      <img src="assets/images/gym4.jpg" alt="Anatomia">
+      <span class="body-tag anim-float" style="top:12%; left:6%;">Shpatulla</span>
+      <span class="body-tag anim-drift" style="top:34%; right:4%;">Krahë & Biceps</span>
+      <span class="body-tag anim-float" style="top:58%; left:10%;">Bark & Core</span>
+      <span class="body-tag anim-drift" style="bottom:6%; right:10%;">Gjoks</span>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="plan.eyebrow">STRUKTURA E TRUPIT</span>
+      <h2 data-i18n="plan.title">Anatomia e Punës — Pjesë për Pjesë</h2>
+      <div class="plan-secret-box">
+        <h4 data-i18n="plan.secret.title">Programi Yt, Sekreti Im</h4>
+        <p data-i18n="plan.secret.body">S'ka dy trupa njësoj — prandaj s'ka dy programe njësoj. Çdo klient merr një plan të ndërtuar posaçërisht për të: sipas trupit, kohës, dhe qëllimit të tij. Kjo është arsyeja pse rezultatet vijnë — jo nga një tabelë e gatshme, por nga vëmendja individuale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRANSFORMIMI (360 & AI) ================= -->
+<section id="transform" class="section-alt">
+  <div class="container transform-grid">
+    <div class="rotator-wrap reveal">
+      <div class="ai-builder">
+        <svg viewBox="0 0 100 190" class="ai-figure-svg">
+          <defs>
+            <g id="aiBodyShape">
+              <circle cx="50" cy="18" r="13"/>
+              <rect x="44" y="29" width="12" height="9"/>
+              <path d="M27,38 L73,38 L65,108 L35,108 Z"/>
+              <path d="M27,38 C16,46 11,68 15,94 C17,99 24,101 28,97 C26,78 28,58 35,44 Z"/>
+              <path d="M73,38 C84,46 89,68 85,94 C83,99 76,101 72,97 C74,78 72,58 65,44 Z"/>
+              <path d="M35,110 L47,110 L45,182 L34,182 Z"/>
+              <path d="M53,110 L65,110 L66,182 L55,182 Z"/>
+            </g>
+          </defs>
+          <use href="#aiBodyShape" class="ai-figure-dim"/>
+          <use href="#aiBodyShape" class="ai-figure-bright"/>
+        </svg>
+        <div class="ai-scanline"></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow" data-i18n="transform.eyebrow">TRANSFORMIMI</span>
+      <h2 data-i18n="transform.title">Transformimi Fillon Këtu</h2>
+      <p data-i18n="transform.body">Çdo klient që fillon me mua ndjek një udhëtim të matur hap pas hapi — humbje peshe, rritje muskulore, dhe mbi të gjitha, disiplinë e re. Progresi gjurmohet javë për javë, në mënyrë të personalizuar.</p>
+      <div class="transform-stats">
+        <div class="transform-stat"><span class="num" data-i18n="transform.stat1.value">-8kg</span><span class="lbl" data-i18n="transform.stat1.label">Humbje Peshe</span></div>
+        <div class="transform-stat"><span class="num" data-i18n="transform.stat2.value">+5kg</span><span class="lbl" data-i18n="transform.stat2.label">Rritje Muskulore</span></div>
+        <div class="transform-stat"><span class="num" data-i18n="transform.stat3.value">12</span><span class="lbl" data-i18n="transform.stat3.label">Javë Pune</span></div>
+      </div>
+      <p class="transform-disclaimer" data-i18n="transform.disclaimer">*Shembull ilustrues i një transformimi tipik — rezultatet ndryshojnë sipas individit, angazhimit dhe pikënisjes.</p>
+      <a href="#booking" class="btn btn-primary" style="margin-top:20px;" data-i18n="transform.cta">Fillo Transformimin Tënd</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOKING (Termine) ================= -->
+<section id="booking" class="section-alt">
+  <div class="container">
+    <div class="ach-head reveal">
+      <span class="eyebrow" data-i18n="booking.eyebrow">REZERVIM</span>
+      <h2 data-i18n="booking.title">Rezervo Terminin Tënd</h2>
+      <p data-i18n="booking.subtitle">Zgjidh një nga terminet e lira më poshtë dhe rezervoje me një klikim — Ajremin i krijon vetë terminet e disponueshme.</p>
+    </div>
+    <div class="slots-wrap reveal" id="slotsWrap">
+      <div class="slots-loading">…</div>
+    </div>
+
+    <!-- Modal-i i konfirmimit te rezervimit -->
+    <div class="modal-overlay" id="bookingModal" style="display:none;">
+      <div class="modal-box">
+        <h3 data-i18n="booking.modal.title">Konfirmo Rezervimin</h3>
+        <div class="modal-slot-info" id="modalSlotInfo"></div>
+        <form id="slotBookingForm">
+          <div class="field">
+            <label data-i18n="booking.name">Emri e Mbiemri</label>
+            <input type="text" name="name" required>
+          </div>
+          <div class="field">
+            <label data-i18n="booking.phone">Numri i Telefonit</label>
+            <input type="tel" name="phone" required>
+          </div>
+          <div class="field">
+            <label data-i18n="booking.note">Shënim (opsionale)</label>
+            <textarea name="note" rows="2"></textarea>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-outline" id="modalCancelBtn" data-i18n="booking.cancel">Anulo</button>
+            <button type="submit" class="btn btn-primary" data-i18n="booking.submit">Konfirmo Terminin</button>
+          </div>
+          <div class="form-msg" id="bookingMsg"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT / CHAT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="ach-head reveal" style="margin-bottom:40px;">
+      <span class="eyebrow" data-i18n="contact.eyebrow">KONTAKT</span>
+      <h2 data-i18n="contact.title">Le të Fillojmë Bashkë</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="social-list">
+          <a class="social-row" href="https://wa.me/38970633233" target="_blank" rel="noopener">
+            <svg class="social-icon" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M22.6 9.4a8.9 8.9 0 0 0-14.1 10.7L7 24l4.1-1.4a8.9 8.9 0 0 0 11.5-13.2Zm-6.6 13a7.4 7.4 0 0 1-3.8-1l-.27-.16-2.5.84.85-2.4-.18-.28a7.4 7.4 0 1 1 5.9 3Zm4-5.5c-.2-.1-1.3-.65-1.5-.73-.2-.08-.35-.1-.5.1-.15.2-.57.72-.7.87-.13.15-.26.16-.47.06a6 6 0 0 1-1.77-1.1 6.6 6.6 0 0 1-1.2-1.5c-.13-.22 0-.33.1-.44.1-.1.22-.26.33-.4.1-.12.14-.2.2-.35.07-.15.03-.28-.02-.4-.06-.1-.5-1.2-.68-1.65-.18-.43-.36-.37-.5-.37h-.43c-.15 0-.4.05-.6.28-.2.22-.8.78-.8 1.9s.82 2.2.93 2.35c.1.15 1.6 2.44 3.9 3.4.55.24.97.38 1.3.48.55.17 1.05.15 1.44.1.44-.07 1.34-.55 1.53-1.07.19-.53.19-.98.13-1.07-.06-.1-.2-.15-.4-.25Z" fill="#fff"/></svg>
+            <div><div class="social-name" data-i18n="contact.whatsapp">Shkruaj në WhatsApp</div><div class="social-sub">+389 70 633 233</div></div>
+          </a>
+          <a class="social-row" href="https://www.instagram.com/ajreminjusufi/" target="_blank" rel="noopener">
+            <svg class="social-icon" viewBox="0 0 32 32"><defs><linearGradient id="ig" x1="0" y1="32" x2="32" y2="0"><stop offset="0" stop-color="#FEE411"/><stop offset=".3" stop-color="#FE4B70"/><stop offset=".6" stop-color="#D6249F"/><stop offset="1" stop-color="#5C1BA6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#ig)"/><rect x="8" y="8" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.3" cy="10.7" r="1.1" fill="#fff"/></svg>
+            <div><div class="social-name">Instagram</div><div class="social-sub">@ajreminjusufi</div></div>
+          </a>
+          <a class="social-row" href="https://www.facebook.com/Ajremin.Jusufi" target="_blank" rel="noopener">
+            <svg class="social-icon" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#1877F2"/><path d="M18.9 16.6h-2.2V24h-3.1v-7.4h-1.6v-2.6h1.6v-1.6c0-2 .9-3.4 3.4-3.4h2.1v2.6h-1.4c-.9 0-1 .3-1 1v1.4h2.4l-.2 2.6Z" fill="#fff"/></svg>
+            <div><div class="social-name">Facebook</div><div class="social-sub">Ajremin Jusufi</div></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="chat-box reveal">
+        <div class="chat-header">
+          <div class="chat-header-avatar">AJ</div>
+          <div>
+            <div class="chat-header-title" data-i18n="contact.chat.title">Bisedë me Ajreminin</div>
+            <div class="chat-header-sub">● Online</div>
+          </div>
+        </div>
+        <div class="chat-gate" id="chatGate">
+          <div class="chat-gate-avatar">AJ</div>
+          <p class="chat-gate-text" data-i18n="contact.chat.gateText">Shkruaj emrin tënd për të filluar bisedën jote private me Ajreminin</p>
+          <div class="chat-gate-row">
+            <input type="text" id="chatGateName" data-i18n-placeholder="contact.chat.namePlaceholder" placeholder="Emri yt">
+            <button class="chat-send" id="chatGateBtn" data-i18n="contact.chat.start">Fillo Bisedën</button>
+          </div>
+        </div>
+        <div class="chat-body" id="chatBody" style="display:none;">
+          <div class="chat-messages" id="chatMessages"></div>
+          <div class="chat-input-row">
+            <input type="text" id="chatInput" data-i18n-placeholder="contact.chat.placeholder" placeholder="Shkruaj mesazhin tënd...">
+            <button class="chat-send" id="chatSend" data-i18n="contact.chat.send">Dërgo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="float-stack">
+  <a class="social-float tiktok-float" href="#" target="_blank" rel="noopener" aria-label="TikTok" title="Shto linkun e TikTok-ut">
+    <span class="pulse-ring"></span>
+    <svg viewBox="0 0 32 32" fill="none"><path d="M20.5 8.6c-1.1-.8-1.8-2-2-3.4h-3v14.6c0 1.5-1.2 2.7-2.7 2.7a2.7 2.7 0 1 1 0-5.4c.3 0 .6 0 .9.1v-3.1c-.3 0-.6-.1-.9-.1a5.8 5.8 0 1 0 5.8 5.8V13c1.2.9 2.6 1.4 4.1 1.4v-3.1c-.8 0-1.6-.3-2.2-.7Z" fill="#fff"/></svg>
+  </a>
+  <a class="social-float ig-float" href="https://www.instagram.com/ajreminjusufi/" target="_blank" rel="noopener" aria-label="Instagram">
+    <span class="pulse-ring"></span>
+    <svg viewBox="0 0 32 32"><defs><linearGradient id="igFloat" x1="0" y1="32" x2="32" y2="0"><stop offset="0" stop-color="#FEE411"/><stop offset=".3" stop-color="#FE4B70"/><stop offset=".6" stop-color="#D6249F"/><stop offset="1" stop-color="#5C1BA6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#igFloat)"/><rect x="8" y="8" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.3" cy="10.7" r="1.1" fill="#fff"/></svg>
+  </a>
+  <a class="social-float wa-float" href="https://wa.me/38970633233" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <span class="pulse-ring"></span>
+    <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#25D366"/><path d="M22.6 9.4a8.9 8.9 0 0 0-14.1 10.7L7 24l4.1-1.4a8.9 8.9 0 0 0 11.5-13.2Zm-6.6 13a7.4 7.4 0 0 1-3.8-1l-.27-.16-2.5.84.85-2.4-.18-.28a7.4 7.4 0 1 1 5.9 3Zm4-5.5c-.2-.1-1.3-.65-1.5-.73-.2-.08-.35-.1-.5.1-.15.2-.57.72-.7.87-.13.15-.26.16-.47.06a6 6 0 0 1-1.77-1.1 6.6 6.6 0 0 1-1.2-1.5c-.13-.22 0-.33.1-.44.1-.1.22-.26.33-.4.1-.12.14-.2.2-.35.07-.15.03-.28-.02-.4-.06-.1-.5-1.2-.68-1.65-.18-.43-.36-.37-.5-.37h-.43c-.15 0-.4.05-.6.28-.2.22-.8.78-.8 1.9s.82 2.2.93 2.35c.1.15 1.6 2.44 3.9 3.4.55.24.97.38 1.3.48.55.17 1.05.15 1.44.1.44-.07 1.34-.55 1.53-1.07.19-.53.19-.98.13-1.07-.06-.1-.2-.15-.4-.25Z" fill="#fff"/></svg>
+  </a>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="brand">AJREMIN <span style="color:var(--red);">JUSUFI</span></div>
+    <p style="margin-top:8px;">© 2026 Ajremin Jusufi. <span data-i18n="footer.rights">Të gjitha të drejtat e rezervuara.</span></p>
+    <div class="footer-links">
+      <a href="https://ifbb.com/" target="_blank" rel="noopener">IFBB.com</a>
+      <a href="https://www.instagram.com/ajreminjusufi/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/Ajremin.Jusufi" target="_blank" rel="noopener">Facebook</a>
+      <a href="/admin" data-i18n="footer.admin">Paneli i Adminit</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
