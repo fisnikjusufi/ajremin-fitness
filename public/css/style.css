@@ -279,6 +279,8 @@ p{ color:var(--text-dim); line-height:1.7; }
 
 /* ---------- ACHIEVEMENTS ---------- */
 .ach-head{ text-align:center; max-width:640px; margin:0 auto 50px; }
+#achievements .ach-head{ max-width:480px; margin:0 auto 26px; }
+#achievements h2{ font-size:clamp(1.4rem, 2.8vw, 2rem); }
 .table-wrap{ margin-bottom:40px; overflow-x:auto; border-radius:var(--radius); border:1px solid var(--line); }
 .result-table{ width:100%; border-collapse:collapse; min-width:560px; background:var(--surface); }
 .result-table caption{
@@ -298,13 +300,32 @@ p{ color:var(--text-dim); line-height:1.7; }
   width:30px; height:30px; border-radius:50%; background:var(--surface-2);
   color:var(--text); font-weight:800; font-size:.85rem; border:1px solid var(--line);
 }
-.links-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:8px; }
+#achievements{ padding:60px 0; }
+.links-row{ display:flex; gap:16px; flex-wrap:wrap; margin-top:0; justify-content:center; }
+.link-float{ display:inline-block; animation:linkFloat 4.5s ease-in-out infinite; }
+.link-float:nth-child(1){ animation-delay:0s; }
+.link-float:nth-child(2){ animation-delay:.7s; }
+.link-float:nth-child(3){ animation-delay:1.4s; }
 .pill-link{
-  display:inline-flex; align-items:center; gap:8px; padding:10px 18px;
-  border:1px solid var(--line); border-radius:999px; font-size:.82rem; font-weight:700;
-  transition:all .2s;
+  display:inline-flex; align-items:center; gap:8px; padding:12px 22px;
+  border:1.5px solid var(--line); border-radius:999px; font-size:.82rem; font-weight:700;
+  background:var(--surface); transition:box-shadow .25s, background .25s, border-color .25s;
 }
-.pill-link:hover{ border-color:var(--red); color:var(--red); }
+.link-float:nth-child(1) .pill-link{ border-color:rgba(212,175,55,.45); color:var(--gold); }
+.link-float:nth-child(2) .pill-link{ border-color:rgba(200,30,58,.45); color:#ff8a9a; }
+.link-float:nth-child(3) .pill-link{ border-color:rgba(138,147,163,.5); color:var(--steel); }
+.pill-link:hover{ box-shadow:0 14px 32px rgba(0,0,0,.35); }
+.link-float:nth-child(1) .pill-link:hover{ background:rgba(212,175,55,.12); border-color:var(--gold); }
+.link-float:nth-child(2) .pill-link:hover{ background:rgba(200,30,58,.14); border-color:var(--red); }
+.link-float:nth-child(3) .pill-link:hover{ background:rgba(138,147,163,.14); border-color:var(--steel); }
+@keyframes linkFloat{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-9px); }
+}
+@media (prefers-reduced-motion: reduce){ .link-float{ animation:none; } }
+@media (max-width:600px){
+  .pill-link{ padding:10px 18px; font-size:.78rem; }
+}
 
 /* ---------- GALLERY (leviz vet, pauzon kur ndalon miu) ---------- */
 .gallery-viewport{ overflow:hidden; padding:30px 4px 40px; }
